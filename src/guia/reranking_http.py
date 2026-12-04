@@ -54,10 +54,16 @@ def _extrair_mensagem(resp: Any, status: int) -> str:
         partes.append(reason)
 
     err = resp.get("error")
+    err_texto: str | None = None
     if isinstance(err, dict):
         msg = err.get("message")
         if isinstance(msg, str) and msg:
-            partes.append(msg)
+            err_texto = msg
+    elif isinstance(err, str) and err:
+        err_texto = err
+
+    if err_texto:
+        partes.append(err_texto)
     else:
         msg = resp.get("message")
         if isinstance(msg, str) and msg:
