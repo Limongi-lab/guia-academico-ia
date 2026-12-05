@@ -1,0 +1,76 @@
+import { describe, expect, it } from "vitest";
+import { POSES, ROTULOS_POSE, poseDoTurno } from "../src/poses.js";
+
+const resultado = (recusou) => ({
+  resposta: "texto",
+  recusou,
+  motivo_recusa: null,
+  citacoes: [],
+  tempos: { recuperacao_s: 1, geracao_s: 1, total_s: 2 },
+  tokens: { entrada: 1, saida: 1 },
+});
+
+const turno = (extra) => ({
+  id: 1,
+  pergunta: "p",
+  instituicao: "ufu",
+  carregando: false,
+  resultado: null,
+  erro: null,
+  ...extra,
+});
+
+describe("POSES e ROTULOS_POSE", () => {
+  it("define exatamente as cinco poses esperadas", () => {
+    expect([...POSES].sort()).toEqual(["acenando", "apontando", "erro", "pensando", "recusando"]);
+  });
+
+  it("tem um rotulo nao vazio e distinto para cada pose", () => {
+    const rotulos = POSES.map((p) => ROTULOS_POSE[p]);
+    rotulos.forEach((r) => expect(typeof r === "string" && r.trim().length > 0).toBe(true));
+    expect(new Set(rotulos).size).toBe(POSES.length);
+  });
+
+  it("usa os rotulos acordados", () => {
+    expect(ROTULOS_POSE).toEqual({
+      acenando: "Robô acenando",
+      pensando: "Robô pensando",
+      apontando: "Robô apontando para as fontes",
+      recusando: "Robô sem encontrar a norma",
+      erro: "Robô com problema",
+    });
+  });
+});
+
+describe("poseDoTurno", () => {
+  it("pensando enquanto carrega", () => {
+    expect(poseDoTurno(turno({ carregando: true }))).toBe("pensando");
+  });
+
+  it("erro quando houve erro", () => {
+    expect(poseDoTurno(turno({ erro: "falhou" }))).toBe("erro");
+  });
+
+  it("recusando quando o sistema recusou", () => {
+    expect(poseDoTurno(turno({ resultado: resultado(true) }))).toBe("recusando");
+  });
+
+  it("apontando quando respondeu com fontes", () => {
+    expect(poseDoTurno(turno({ resultado: resultado(false) }))).toBe("apontando");
+  });
+
+  it("carregando tem prioridade sobre o resto", () => {
+    expect(poseDoTurno(turno({ carregando: true, erro: "x", resultado: resultado(false) }))).toBe("pensando");
+  });
+
+  it("sempre devolve uma pose conhecida", () => {
+    const casos = [
+      turno({ carregando: true }),
+      turno({ erro: "e" }),
+      turno({ resultado: resultado(true) }),
+      turno({ resultado: resultado(false) }),
+      turno({}),
+    ];
+    casos.forEach((c) => expect(POSES).toContain(poseDoTurno(c)));
+  });
+});
