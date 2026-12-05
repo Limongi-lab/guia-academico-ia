@@ -6,6 +6,13 @@ Assistente que responde dúvidas sobre normas da graduação da UFU e da UNIUBE 
 
 **Situação:** funciona de ponta a ponta na minha máquina (banco, API e front). Ainda não está hospedado: com o reranker rodando em CPU, uma pergunta leva cerca de 28 segundos. Os números de qualidade estão abaixo, incluindo os ruins.
 
+## Resumo
+
+- **O que faz:** responde perguntas sobre normas da graduação citando artigo, página e o texto do artigo, e recusa quando a norma não cobre.
+- **Como medi:** duas listas de perguntas separadas (DEV para decidir, TESTE para confirmar), com a regra de cada mudança escrita antes de ver o resultado.
+- **Resultado no TESTE:** 19 de 30 perguntas com a fonte certa e 5 de 5 recusas corretas. No DEV, 28 de 32. A diferença entre os dois é o principal ponto em aberto.
+- **O que falta:** a latência (cerca de 28 s por pergunta, sem GPU) e o diagnóstico de 6 recusas indevidas.
+
 ## O problema
 
 Regras de trancamento, aproveitamento de estudos, estágio e TCC estão espalhadas em PDFs de dezenas de páginas, com redações antigas e novas misturadas. Eu queria uma ferramenta que respondesse com a fonte na mão, e que soubesse dizer "isso não está nas normas".
@@ -86,7 +93,9 @@ Todas as linhas usam o mesmo modelo. "Fonte certa" é sobre as 32 perguntas com 
 
 Com 32 perguntas, diferença de uma pergunta é ruído, por isso as regras pediam pelo menos duas a mais.
 
-## O que não funcionou
+## Experimentos que não entraram
+
+Cada item foi testado contra uma regra definida antes do resultado. O que não passou ficou fora do sistema, e os resultados continuam em `avaliacao/resultados/`.
 
 - **Busca híbrida (vetorial + texto com RRF).** A busca textual sozinha foi fraca (DEV 0,45 / 0,48 / 0,55 / 0,71) e a híbrida piorou no TESTE (0,37 no @1, contra 0,60 da vetorial). Ficou no repositório como resultado negativo.
 - **Agrupar trechos por artigo.** Falhou a regra no DEV e quebra os procedimentos, porque os passos de um procedimento compartilham o mesmo artigo-pai.
