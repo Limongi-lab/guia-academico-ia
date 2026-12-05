@@ -1,0 +1,1131 @@
+{
+  "rotulo": "teste-final",
+  "n_perguntas": 35,
+  "n_avaliadas": 35,
+  "pendentes": [],
+  "n_erros": 0,
+  "erros": [],
+  "n_recusa": 5,
+  "n_recusa_correta": 5,
+  "taxa_recusa_correta": 1.0,
+  "n_validas": 30,
+  "n_respondidas": 21,
+  "n_recusa_indevida": 9,
+  "taxa_recusa_indevida": 0.3,
+  "n_citacao_correta": 19,
+  "taxa_citacao_correta": 0.9047619047619048,
+  "aproveitamento": 0.6333333333333333,
+  "motivos_recusa": {
+    "llm_recusou": 14
+  },
+  "chamadas_llm": 35,
+  "tokens_entrada_total": 35168,
+  "tokens_saida_total": 1330,
+  "tokens_entrada_medio": 1004.8,
+  "tokens_saida_medio": 38.0,
+  "latencia_media_s": 3.418954837149275,
+  "latencia_mediana_s": 2.9315699000144377,
+  "latencia_max_s": 17.449723499943502,
+  "custo_usd": null,
+  "custo_usd_por_chamada": null,
+  "por_pergunta": [
+    {
+      "id": "q100",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 1580,
+      "tokens_saida": 7,
+      "latencia_s": 5.0038142000557855,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 37, p. 13",
+        "Art. 34, p. 12",
+        "Art. 62, p. 20-21"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-42#1",
+        "uniube-regimento-geral-2015/art-34#3",
+        "uniube-regimento-geral-2015/art-34#6"
+      ]
+    },
+    {
+      "id": "q101",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 906,
+      "tokens_saida": 57,
+      "latencia_s": 1.1468044000212103,
+      "erro": null,
+      "resposta_bruta": "Se o aluno não requerer a renovação do trancamento para o período letivo seguinte, ele será considerado em estado de abandono, e o seu retorno ficará condicionado à existência de vaga no curso ou em outro afim, mediante requerimento do aluno [1].",
+      "contexto": [
+        "Art. 37, p. 13",
+        "Art. 36, p. 13",
+        "Art. 33, p. 12"
+      ],
+      "citacoes": [
+        "Art. 37, p. 13"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-39#1",
+        "uniube-regimento-geral-2015/art-40#1",
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-50#1",
+        "uniube-regimento-geral-2015/art-35#1"
+      ]
+    },
+    {
+      "id": "q102",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 905,
+      "tokens_saida": 46,
+      "latencia_s": 4.261968599981628,
+      "erro": null,
+      "resposta_bruta": "Não, o trancamento de matrícula pode ser deferido desde que o aluno, ou seu responsável, esteja em dia com suas obrigações e encargos educacionais devidos pelos serviços colocados à sua disposição [1].",
+      "contexto": [
+        "Art. 37, p. 13",
+        "Art. 36, p. 13",
+        "Art. 33, p. 12"
+      ],
+      "citacoes": [
+        "Art. 37, p. 13"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-35#1",
+        "uniube-regimento-geral-2015/art-34#3",
+        "uniube-regimento-geral-2015/art-34#1",
+        "uniube-regimento-geral-2015/art-34#6",
+        "uniube-regimento-geral-2015/art-42#1"
+      ]
+    },
+    {
+      "id": "q103",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 842,
+      "tokens_saida": 71,
+      "latencia_s": 2.9903545000124723,
+      "erro": null,
+      "resposta_bruta": "A frequência mínima exigida para ser aprovado é de 75% das aulas dadas e atividades executadas [1]. No entanto, se o aproveitamento do aluno for igual ou superior a 90%, a frequência mínima suficiente para a aprovação é de 2/3 (dois terços) das cargas horárias previstas [1].",
+      "contexto": [
+        "Art. 50, p. 16-17",
+        "Art. 47, p. 16",
+        "Art. 79, p. 24"
+      ],
+      "citacoes": [
+        "Art. 50, p. 16-17"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-50#1",
+        "uniube-regimento-geral-2015/art-47#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-29#1",
+        "uniube-regimento-geral-2015/art-46#1",
+        "uniube-regimento-geral-2015/art-30#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-43#1",
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-4#1"
+      ]
+    },
+    {
+      "id": "q104",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1015,
+      "tokens_saida": 30,
+      "latencia_s": 3.8792538000270724,
+      "erro": null,
+      "resposta_bruta": "O aluno que obtiver nota igual ou superior a 60,0 (sessenta) na Avaliação Continuada estará aprovado [1].",
+      "contexto": [
+        "Art. 47, p. 16",
+        "Art. 46, p. 15-16",
+        "Art. 79, p. 24"
+      ],
+      "citacoes": [
+        "Art. 47, p. 16"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-47#1",
+        "uniube-regimento-geral-2015/art-46#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-46#3",
+        "uniube-regimento-geral-2015/art-46#5",
+        "uniube-regimento-geral-2015/art-50#1",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-34#4",
+        "uniube-regimento-geral-2015/art-36#1"
+      ]
+    },
+    {
+      "id": "q105",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1193,
+      "tokens_saida": 49,
+      "latencia_s": 0.7638734000502154,
+      "erro": null,
+      "resposta_bruta": "O aluno pode cancelar sua matrícula em disciplina, unidade temática ou atividade do período em que está cursando até decorridos 25% (vinte e cinco por cento) dos dias letivos de cada semestre ou ano letivo [1].",
+      "contexto": [
+        "Art. 34, p. 12",
+        "Art. 36, p. 13",
+        "Art. 79, p. 24"
+      ],
+      "citacoes": [
+        "Art. 34, p. 12"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-40#1",
+        "uniube-regimento-geral-2015/art-34#3",
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-34#6",
+        "uniube-regimento-geral-2015/art-34#1",
+        "uniube-regimento-geral-2015/art-34#4"
+      ]
+    },
+    {
+      "id": "q106",
+      "tipo": "inconsistencia_fonte",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 768,
+      "tokens_saida": 7,
+      "latencia_s": 4.830436700023711,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 66, p. 22-23",
+        "Art. 64, p. 21-22",
+        "Art. 6º, p. 4"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-66#1",
+        "uniube-regimento-geral-2015/art-64#1",
+        "uniube-regimento-geral-2015/art-6#1",
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-59#1",
+        "uniube-regimento-geral-2015/art-14#1",
+        "uniube-regimento-geral-2015/art-29#1",
+        "uniube-regimento-geral-2015/art-62#9",
+        "uniube-regimento-geral-2015/art-62#10"
+      ]
+    },
+    {
+      "id": "q107",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 888,
+      "tokens_saida": 66,
+      "latencia_s": 0.7553746999474242,
+      "erro": null,
+      "resposta_bruta": "Sim, as disciplinas, unidades temáticas ou atividades em dependência podem ser cursadas pelo aluno em conjunto com as disciplinas, unidades temáticas ou atividades do período no qual requerer matrícula, desde que seja respeitada a compatibilidade horária e observado o disposto no § 3º do Art. 34 [1].",
+      "contexto": [
+        "Art. 34, p. 12",
+        "Art. 33, p. 12",
+        "Art. 41, p. 14"
+      ],
+      "citacoes": [
+        "Art. 34, p. 12"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-34#1",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-34#6",
+        "uniube-regimento-geral-2015/art-34#3",
+        "uniube-regimento-geral-2015/art-34#4",
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-41#1",
+        "uniube-regimento-geral-2015/art-43#1",
+        "uniube-regimento-geral-2015/art-40#1"
+      ]
+    },
+    {
+      "id": "q108",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 739,
+      "tokens_saida": 7,
+      "latencia_s": 2.4223965000128374,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 40, p. 13-14",
+        "Art. 44, p. 14-15",
+        "Art. 43, p. 14"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-40#1",
+        "uniube-regimento-geral-2015/art-44#1",
+        "uniube-regimento-geral-2015/art-43#1",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-34#1",
+        "uniube-regimento-geral-2015/art-34#6",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-71#1",
+        "uniube-regimento-geral-2015/art-34#3"
+      ]
+    },
+    {
+      "id": "q109",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 708,
+      "tokens_saida": 17,
+      "latencia_s": 4.274898000061512,
+      "erro": null,
+      "resposta_bruta": "As transferências compulsórias, previstas em lei, independem de vagas [1].",
+      "contexto": [
+        "Art. 42, p. 14",
+        "Art. 43, p. 14",
+        "Art. 44, p. 14-15"
+      ],
+      "citacoes": [
+        "Art. 42, p. 14"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-42#1",
+        "uniube-regimento-geral-2015/art-43#1",
+        "uniube-regimento-geral-2015/art-44#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-32#1",
+        "uniube-regimento-geral-2015/art-71#1"
+      ]
+    },
+    {
+      "id": "q110",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 969,
+      "tokens_saida": 24,
+      "latencia_s": 0.9771119999932125,
+      "erro": null,
+      "resposta_bruta": "O ano letivo regular tem duração mínima de 200 dias de trabalho acadêmico efetivo [1].",
+      "contexto": [
+        "Art. 29, p. 11",
+        "Art. 79, p. 24",
+        "Art. 34, p. 12"
+      ],
+      "citacoes": [
+        "Art. 29, p. 11"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-29#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-34#2",
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-14#1",
+        "uniube-regimento-geral-2015/art-56#1",
+        "uniube-regimento-geral-2015/art-45#1",
+        "uniube-regimento-geral-2015/art-57#1",
+        "uniube-regimento-geral-2015/art-34#5"
+      ]
+    },
+    {
+      "id": "q111",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1388,
+      "tokens_saida": 57,
+      "latencia_s": 4.840238100034185,
+      "erro": null,
+      "resposta_bruta": "As sanções disciplinares previstas para os membros discentes da comunidade acadêmica são:\n\na) advertência verbal; [1]\nb) repreensão por escrito; [1]\nc) suspensão; e [1]\nd) desligamento. [1]",
+      "contexto": [
+        "Art. 62, p. 20-21",
+        "Art. 65, p. 22",
+        "Art. 79, p. 24"
+      ],
+      "citacoes": [
+        "Art. 62, p. 20-21"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-65#1",
+        "uniube-regimento-geral-2015/art-62#1",
+        "uniube-regimento-geral-2015/art-62#10",
+        "uniube-regimento-geral-2015/art-62#9",
+        "uniube-regimento-geral-2015/art-62#3",
+        "uniube-regimento-geral-2015/art-62#11",
+        "uniube-regimento-geral-2015/art-62#4",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-62#8"
+      ]
+    },
+    {
+      "id": "q112",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1393,
+      "tokens_saida": 40,
+      "latencia_s": 3.212076500058174,
+      "erro": null,
+      "resposta_bruta": "O(a) aluno(a) que sofrer a pena de desligamento fica impedido(a) de reingressar na Instituição pelo prazo de até 10 anos [1].",
+      "contexto": [
+        "Art. 62, p. 20-21",
+        "Art. 65, p. 22",
+        "Art. 79, p. 24"
+      ],
+      "citacoes": [
+        "Art. 62, p. 20-21"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-62#1",
+        "uniube-regimento-geral-2015/art-62#10",
+        "uniube-regimento-geral-2015/art-62#9",
+        "uniube-regimento-geral-2015/art-65#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-62#3",
+        "uniube-regimento-geral-2015/art-62#4",
+        "uniube-regimento-geral-2015/art-62#2",
+        "uniube-regimento-geral-2015/art-62#7"
+      ]
+    },
+    {
+      "id": "q113",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1071,
+      "tokens_saida": 27,
+      "latencia_s": 1.3047679000301287,
+      "erro": null,
+      "resposta_bruta": "O mandato do representante discente (aluno) no Colegiado de Curso é de 1 (um) ano [1].",
+      "contexto": [
+        "Art. 14, p. 7",
+        "Art. 61, p. 20",
+        "Art. 15, p. 7-8"
+      ],
+      "citacoes": [
+        "Art. 14, p. 7"
+      ],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-14#1",
+        "uniube-regimento-geral-2015/art-61#1",
+        "uniube-regimento-geral-2015/art-15#1",
+        "uniube-regimento-geral-2015/art-16#1",
+        "uniube-regimento-geral-2015/art-11#1",
+        "uniube-regimento-geral-2015/art-4#2",
+        "uniube-regimento-geral-2015/art-21#1",
+        "uniube-regimento-geral-2015/art-64#1",
+        "uniube-regimento-geral-2015/art-13#1",
+        "uniube-regimento-geral-2015/art-62#5"
+      ]
+    },
+    {
+      "id": "q114",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 870,
+      "tokens_saida": 7,
+      "latencia_s": 1.6581636000191793,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 37, p. 13",
+        "Art. 36, p. 13",
+        "Art. 43, p. 14"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-37#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "uniube-regimento-geral-2015/art-43#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-34#5",
+        "uniube-regimento-geral-2015/art-38#1",
+        "uniube-regimento-geral-2015/art-62#5",
+        "uniube-regimento-geral-2015/art-34#4",
+        "uniube-regimento-geral-2015/art-44#1",
+        "uniube-regimento-geral-2015/art-53#1"
+      ]
+    },
+    {
+      "id": "q115",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 919,
+      "tokens_saida": 152,
+      "latencia_s": 0.9669586999807507,
+      "erro": null,
+      "resposta_bruta": "O limite padrão é de 30 (trinta) horas semanais [1]. No entanto, a jornada poderá ser de até 40 (quarenta) horas semanais nos casos em que o estudante estiver matriculado somente no componente curricular de Estágio Obrigatório e/ou Trabalho de Conclusão de Curso/Projeto de Fim de Curso ou no período de férias acadêmicas (segundo o Calendário Acadêmico aprovado pelo CONGRAD), desde que previsto no Projeto Pedagógico ou nas Normas Complementares de Estágio do Curso [1]. Além disso, a soma das jornadas de estágio não pode ultrapassar esse limite máximo caso o estudante realize mais de um estágio concomitantemente [1, 2].",
+      "contexto": [
+        "Art. 31, p. 11",
+        "Art. 32, p. 11",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Art. 31, p. 11",
+        "Art. 32, p. 11"
+      ],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-31#1",
+        "ufu-normas-estagio/art-32#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-16#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-licenciatura/secao-2#5",
+        "ufu-normas-estagio/art-45#1"
+      ]
+    },
+    {
+      "id": "q116",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 1121,
+      "tokens_saida": 7,
+      "latencia_s": 0.9924999000504613,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 16, p. 6",
+        "Texto principal",
+        "Texto principal"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-16#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-34#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-licenciatura/secao-2#5",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "ufu-normas-estagio/art-32#1",
+        "ufu-normas-estagio/art-45#1"
+      ]
+    },
+    {
+      "id": "q117",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1108,
+      "tokens_saida": 29,
+      "latencia_s": 4.372212600079365,
+      "erro": null,
+      "resposta_bruta": "O relatório de atividades deve ser confeccionado pelo estagiário em periodicidade nunca superior a 6 (seis) meses [2].",
+      "contexto": [
+        "Texto principal",
+        "Art. 12, p. 5",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Art. 12, p. 5"
+      ],
+      "recuperados_ids": [
+        "prograd-estagio-interno-obrigatorio/secao-2#5",
+        "ufu-normas-estagio/art-12#1",
+        "prograd-estagio-licenciatura/secao-2#9",
+        "prograd-estagio-externo-pagina/secao-2#6",
+        "prograd-estagio-interno-obrigatorio/secao-2#4",
+        "prograd-estagio-licenciatura/secao-2#11",
+        "prograd-estagio-licenciatura/secao-2#5",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-licenciatura/secao-2#6",
+        "prograd-estagio-licenciatura/secao-2#8"
+      ]
+    },
+    {
+      "id": "q118",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 994,
+      "tokens_saida": 105,
+      "latencia_s": 2.956821099971421,
+      "erro": null,
+      "resposta_bruta": "Sim, é assegurado ao estudante um período de recesso de 30 (trinta) dias sempre que o estágio tiver duração igual ou superior a 1 (um) ano, a ser gozado preferencialmente durante as férias escolares [3]. Os dias de recesso serão concedidos de maneira proporcional caso a duração do estágio seja inferior a 1 (um) ano [3]. Além disso, o recesso deverá ser remunerado quando o estudante receber bolsa ou outra forma de contraprestação [3].",
+      "contexto": [
+        "Texto principal",
+        "Texto principal",
+        "Art. 36, p. 12"
+      ],
+      "citacoes": [
+        "Art. 36, p. 12"
+      ],
+      "recuperados_ids": [
+        "prograd-estagio-interno-nao-obrigatorio/secao-2#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-36#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-30#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "ufu-normas-gerais-graduacao/art-163#1",
+        "ufu-normas-estagio/art-46#1",
+        "ufu-normas-estagio/art-48#1"
+      ]
+    },
+    {
+      "id": "q119",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": false,
+      "tokens_entrada": 752,
+      "tokens_saida": 55,
+      "latencia_s": 2.9315699000144377,
+      "erro": null,
+      "resposta_bruta": "Sim, quando o estágio de um estudante da UFU é realizado na modalidade não obrigatório no âmbito da própria UFU, ele será remunerado com o pagamento de bolsa, de auxílio-transporte e de seguro de acidentes pessoais pela instituição [2].",
+      "contexto": [
+        "Art. 40, p. 13",
+        "Art. 39, p. 12",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Art. 39, p. 12"
+      ],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-40#1",
+        "ufu-normas-estagio/art-39#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "ufu-normas-estagio/art-44#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-41#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-23#1"
+      ]
+    },
+    {
+      "id": "q120",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 759,
+      "tokens_saida": 7,
+      "latencia_s": 1.0152092000935227,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 40, p. 13",
+        "Texto principal",
+        "Art. 39, p. 12"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-40#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "ufu-normas-estagio/art-39#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-48#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "ufu-normas-estagio/art-44#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-2#2"
+      ]
+    },
+    {
+      "id": "q121",
+      "tipo": "procedimento",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1641,
+      "tokens_saida": 30,
+      "latencia_s": 10.772548599983566,
+      "erro": null,
+      "resposta_bruta": "O SESTA terá o prazo de 5 (cinco) dias úteis para análise e devolução de parecer para qualquer requerimento [1].",
+      "contexto": [
+        "Art. 9º, p. 4",
+        "Texto principal",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Art. 9º, p. 4"
+      ],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-9#8",
+        "prograd-estagio-licenciatura/secao-2#5",
+        "prograd-estagio-interno-obrigatorio/secao-2#4",
+        "prograd-estagio-licenciatura/secao-2#8",
+        "ufu-normas-estagio/art-9#9",
+        "ufu-normas-estagio/art-6#1",
+        "ufu-normas-estagio/art-22#2",
+        "ufu-normas-estagio/art-15#1",
+        "ufu-normas-estagio/art-9#7",
+        "ufu-normas-estagio/art-22#1"
+      ]
+    },
+    {
+      "id": "q122",
+      "tipo": "procedimento",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 1543,
+      "tokens_saida": 68,
+      "latencia_s": 4.673509899992496,
+      "erro": null,
+      "resposta_bruta": "Não. A documentação e o Termo de Compromisso de Estágio devem ser celebrados e enviados para assinatura do SESTA da Universidade, contendo as assinaturas de todas as outras partes envolvidas, antes do início da atividade de estágio, não havendo a possibilidade de assinatura com data retroativa [1, 2].",
+      "contexto": [
+        "Texto principal",
+        "Art. 9º, p. 4",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Texto principal",
+        "Art. 9º, p. 4"
+      ],
+      "recuperados_ids": [
+        "prograd-estagio-interno-obrigatorio/secao-2#3",
+        "ufu-normas-estagio/art-9#10",
+        "ufu-normas-estagio/art-9#7",
+        "ufu-normas-estagio/art-9#11",
+        "ufu-normas-estagio/art-9#2",
+        "ufu-normas-estagio/art-9#5",
+        "ufu-normas-estagio/art-9#4",
+        "ufu-normas-estagio/art-9#3",
+        "prograd-estagio-externo-pagina/secao-2#7",
+        "ufu-normas-estagio/art-9#1"
+      ]
+    },
+    {
+      "id": "q123",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 919,
+      "tokens_saida": 101,
+      "latencia_s": 5.618405299959704,
+      "erro": null,
+      "resposta_bruta": "Com base nos documentos fornecidos, a responsabilidade pelo pagamento do seguro de acidentes pessoais do estagiário varia conforme a modalidade do estágio:\n\n* **Estágio não obrigatório:** O seguro de acidentes pessoais é pago pela UFU [2].\n* **Estágio obrigatório:** A contratação do seguro é obrigatoriamente da parte concedente, mas a responsabilidade poderá, alternativamente, ser assumida pela UFU [1, 3].",
+      "contexto": [
+        "Art. 16, p. 6",
+        "Art. 39, p. 12",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Art. 39, p. 12",
+        "Art. 16, p. 6",
+        "Texto principal"
+      ],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-16#1",
+        "ufu-normas-estagio/art-39#1",
+        "prograd-estagio-externo-pagina/secao-2#6",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "ufu-normas-estagio/art-48#1",
+        "ufu-normas-estagio/art-46#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-43#1"
+      ]
+    },
+    {
+      "id": "q124",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 925,
+      "tokens_saida": 27,
+      "latencia_s": 17.449723499943502,
+      "erro": null,
+      "resposta_bruta": "Um supervisor da parte concedente não poderá supervisionar mais do que 10 (dez) estagiários simultaneamente [1].",
+      "contexto": [
+        "Art. 16, p. 6",
+        "Art. 7º, p. 3",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Art. 16, p. 6"
+      ],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-16#1",
+        "ufu-normas-estagio/art-7#1",
+        "fagen-gi-estagio/secao-1#2",
+        "ufu-normas-estagio/art-17#1",
+        "ufu-normas-estagio/art-43#1",
+        "prograd-estagio-licenciatura/secao-2#10",
+        "prograd-estagio-licenciatura/secao-1#2",
+        "prograd-estagio-externo-pagina/secao-1#2",
+        "prograd-estagio-interno-obrigatorio/secao-2#6",
+        "ufu-normas-estagio/art-26#1"
+      ]
+    },
+    {
+      "id": "q125",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 980,
+      "tokens_saida": 7,
+      "latencia_s": 0.9550514000002295,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Texto principal",
+        "Art. 16, p. 6",
+        "Art. 23, p. 9"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-16#1",
+        "ufu-normas-estagio/art-23#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-licenciatura/secao-2#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-2#2",
+        "ufu-normas-estagio/art-48#1"
+      ]
+    },
+    {
+      "id": "q126",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": true,
+      "tokens_entrada": 843,
+      "tokens_saida": 42,
+      "latencia_s": 1.2050741999410093,
+      "erro": null,
+      "resposta_bruta": "Sim. Após o retorno do estudante, caberá ao Colegiado do Curso de Graduação decidir pela convalidação do estágio em mobilidade como estágio obrigatório ou como atividade acadêmica complementar [1].",
+      "contexto": [
+        "Art. 45, p. 14",
+        "Art. 48, p. 15",
+        "Art. 47, p. 14"
+      ],
+      "citacoes": [
+        "Art. 45, p. 14"
+      ],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-45#1",
+        "ufu-normas-estagio/art-48#1",
+        "ufu-normas-estagio/art-47#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-46#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "ufu-normas-estagio/art-40#1"
+      ]
+    },
+    {
+      "id": "q127",
+      "tipo": "procedimento",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 1151,
+      "tokens_saida": 7,
+      "latencia_s": 0.6159737999550998,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Texto principal",
+        "Texto principal",
+        "Texto principal"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-40#1",
+        "ufu-normas-estagio/art-45#1",
+        "ufu-normas-estagio/art-48#1",
+        "ufu-normas-estagio/art-38#1",
+        "ufu-normas-estagio/art-16#1"
+      ]
+    },
+    {
+      "id": "q128",
+      "tipo": "resposta_direta",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 1236,
+      "tokens_saida": 7,
+      "latencia_s": 0.7325248999986798,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Texto principal",
+        "Art. 78, p. 22-23",
+        "Texto principal"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "ufu-normas-gerais-graduacao/art-78#1",
+        "ufu-normas-gerais-graduacao/art-78#2",
+        "ufu-normas-gerais-graduacao/art-78#3",
+        "ufu-normas-gerais-graduacao/art-78#4",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-39#1",
+        "prograd-estagio-pagina/secao-1#1"
+      ]
+    },
+    {
+      "id": "q129",
+      "tipo": "resposta_direta",
+      "recusou": false,
+      "motivo_recusa": null,
+      "citacao_ok": false,
+      "tokens_entrada": 1150,
+      "tokens_saida": 139,
+      "latencia_s": 0.9516127000097185,
+      "erro": null,
+      "resposta_bruta": "Para a realização do Estágio Interno Obrigatório na UFU, é necessário estar regularmente matriculado e frequente em curso de graduação da UFU, atender às Normas Gerais de Estágio de Graduação da UFU e às Normas Complementares de Estágio do curso, além de formalizar o estágio através do Termo de Compromisso de Estágio (TCE) [1]. \n\nPor outro lado, para o Estágio Externo Obrigatório e para o Estágio dos cursos de Licenciatura Obrigatório, o estudante deverá se matricular em disciplina de estágio prevista no Projeto Pedagógico do Curso [2, 3].",
+      "contexto": [
+        "Texto principal",
+        "Texto principal",
+        "Texto principal"
+      ],
+      "citacoes": [
+        "Texto principal",
+        "Texto principal",
+        "Texto principal"
+      ],
+      "recuperados_ids": [
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-28#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-48#1",
+        "ufu-normas-estagio/art-45#1",
+        "prograd-estagio-licenciatura/secao-2#1",
+        "ufu-normas-estagio/art-46#1"
+      ]
+    },
+    {
+      "id": "q130",
+      "tipo": "recusa",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 754,
+      "tokens_saida": 7,
+      "latencia_s": 6.665689400047995,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 39, p. 12",
+        "Art. 40, p. 13",
+        "Texto principal"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "ufu-normas-estagio/art-39#1",
+        "ufu-normas-estagio/art-40#1",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "prograd-estagio-pagina/secao-1#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-44#1",
+        "ufu-normas-estagio/art-48#1",
+        "ufu-normas-estagio/art-42#1"
+      ]
+    },
+    {
+      "id": "q131",
+      "tipo": "recusa",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 974,
+      "tokens_saida": 7,
+      "latencia_s": 2.046172900008969,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Texto principal",
+        "Art. 14, p. 5",
+        "Texto principal"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "prograd-estagio-pagina/secao-1#1",
+        "ufu-normas-estagio/art-14#1",
+        "prograd-estagio-interno-obrigatorio/secao-1#1",
+        "prograd-estagio-externo-pagina/secao-1#2",
+        "prograd-estagio-externo-pagina/secao-1#1",
+        "prograd-estagio-licenciatura/secao-1#2",
+        "prograd-estagio-interno-obrigatorio/secao-1#2",
+        "prograd-estagio-licenciatura/secao-1#1",
+        "prograd-estagio-interno-nao-obrigatorio/secao-1#1",
+        "ufu-normas-estagio/art-48#1"
+      ]
+    },
+    {
+      "id": "q132",
+      "tipo": "recusa",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 751,
+      "tokens_saida": 7,
+      "latencia_s": 2.6250602999934927,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 37, p. 13",
+        "Art. 110, p. 30",
+        "Art. 102, p. 29"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-37#1",
+        "ufu-normas-gerais-graduacao/art-110#1",
+        "ufu-normas-gerais-graduacao/art-102#1",
+        "ufu-normas-gerais-graduacao/art-101#1",
+        "ufu-normas-gerais-graduacao/art-100#1",
+        "ufu-normas-gerais-graduacao/art-108#1",
+        "ufu-normas-gerais-graduacao/art-92#1",
+        "ufu-normas-gerais-graduacao/art-99#1",
+        "ufu-normas-gerais-graduacao/art-107#1",
+        "ufu-normas-gerais-graduacao/art-2#13"
+      ]
+    },
+    {
+      "id": "q133",
+      "tipo": "recusa",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 757,
+      "tokens_saida": 7,
+      "latencia_s": 4.087497599888593,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Art. 37, p. 13",
+        "Art. 107, p. 30",
+        "Art. 110, p. 30"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "uniube-regimento-geral-2015/art-37#1",
+        "ufu-normas-gerais-graduacao/art-107#1",
+        "ufu-normas-gerais-graduacao/art-110#1",
+        "ufu-normas-gerais-graduacao/art-102#1",
+        "ufu-normas-gerais-graduacao/art-101#1",
+        "uniube-regimento-geral-2015/art-36#1",
+        "ufu-normas-gerais-graduacao/art-108#1",
+        "ufu-normas-gerais-graduacao/art-2#13",
+        "ufu-normas-gerais-graduacao/art-99#1",
+        "ufu-normas-gerais-graduacao/art-119#1"
+      ]
+    },
+    {
+      "id": "q134",
+      "tipo": "recusa",
+      "recusou": true,
+      "motivo_recusa": "llm_recusou",
+      "citacao_ok": null,
+      "tokens_entrada": 656,
+      "tokens_saida": 7,
+      "latencia_s": 5.707770499982871,
+      "erro": null,
+      "resposta_bruta": "NAO_ENCONTRADO",
+      "contexto": [
+        "Contato",
+        "Contato",
+        "Contato"
+      ],
+      "citacoes": [],
+      "recuperados_ids": [
+        "prograd-estagio-externo-pagina/contato#1",
+        "prograd-estagio-licenciatura/contato#1",
+        "prograd-estagio-pagina/contato#1",
+        "prograd-estagio-interno-obrigatorio/contato#1",
+        "prograd-estagio-interno-nao-obrigatorio/contato#1",
+        "uniube-regimento-geral-2015/art-79#1",
+        "uniube-regimento-geral-2015/art-57#1",
+        "uniube-regimento-geral-2015/art-66#1",
+        "uniube-regimento-geral-2015/art-33#1",
+        "uniube-regimento-geral-2015/art-62#7"
+      ]
+    }
+  ]
+}
