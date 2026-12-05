@@ -21,8 +21,8 @@ const turno = (extra) => ({
 });
 
 describe("POSES e ROTULOS_POSE", () => {
-  it("define exatamente as cinco poses esperadas", () => {
-    expect([...POSES].sort()).toEqual(["acenando", "apontando", "erro", "pensando", "recusando"]);
+  it("define exatamente as seis poses esperadas", () => {
+    expect([...POSES].sort()).toEqual(["acenando", "apontando", "erro", "ouvindo", "pensando", "recusando"]);
   });
 
   it("tem um rotulo nao vazio e distinto para cada pose", () => {
@@ -34,6 +34,7 @@ describe("POSES e ROTULOS_POSE", () => {
   it("usa os rotulos acordados", () => {
     expect(ROTULOS_POSE).toEqual({
       acenando: "Robô acenando",
+      ouvindo: "Robô ouvindo",
       pensando: "Robô pensando",
       apontando: "Robô apontando para as fontes",
       recusando: "Robô sem encontrar a norma",

@@ -124,4 +124,34 @@ describe("App com robo", () => {
     const turno = screen.getAllByRole("article")[0];
     expect(within(turno).getAllByRole("img")).toHaveLength(1);
   });
+
+  it("o robo do palco passa a ouvir enquanto a pessoa digita", () => {
+    render(<App perguntarFn={vi.fn()} />);
+    const palco = screen.getByTestId("palco");
+    expect(within(palco).getByRole("img", { name: ROTULOS_POSE.acenando })).not.toBeNull();
+    fireEvent.change(screen.getByLabelText("Sua pergunta"), { target: { value: "Qual o prazo" } });
+    expect(within(palco).getByRole("img", { name: ROTULOS_POSE.ouvindo })).not.toBeNull();
+    fireEvent.change(screen.getByLabelText("Sua pergunta"), { target: { value: "   " } });
+    expect(within(palco).getByRole("img", { name: ROTULOS_POSE.acenando })).not.toBeNull();
+    fireEvent.change(screen.getByLabelText("Sua pergunta"), { target: { value: "" } });
+    expect(within(palco).getByRole("img", { name: ROTULOS_POSE.acenando })).not.toBeNull();
+  });
+
+  it("o robo do palco segue o ponteiro, mas o avatar das mensagens nao", async () => {
+    const { fn, chamadas } = controlada();
+    render(<App perguntarFn={fn} />);
+    const palco = screen.getByTestId("palco");
+    const roboPalco = within(palco).getByRole("img");
+    roboPalco.getBoundingClientRect = () => ({ left: 100, top: 100, width: 200, height: 200 });
+    fireEvent.mouseMove(window, { clientX: 1200, clientY: 200 });
+    expect(roboPalco.style.getPropertyValue("--olho-x")).toBe("7px");
+    perguntar("Qual o prazo?");
+    await act(async () => {
+      chamadas[0].resolve(resultadoOk);
+    });
+    const avatar = within(screen.getAllByRole("article")[0]).getByRole("img");
+    avatar.getBoundingClientRect = () => ({ left: 100, top: 100, width: 200, height: 200 });
+    fireEvent.mouseMove(window, { clientX: -900, clientY: 200 });
+    expect(avatar.style.getPropertyValue("--olho-x")).toBe("");
+  });
 });
