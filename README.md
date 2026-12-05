@@ -4,7 +4,7 @@ Assistente que responde dúvidas sobre normas da graduação da UFU e da UNIUBE 
 
 > Este é um projeto de portfólio e **não é um canal oficial** de nenhuma das duas instituições. Ele erra. Confira sempre o documento citado antes de decidir qualquer coisa.
 
-**Situação:** funciona de ponta a ponta na minha máquina (banco, API e front). Ainda não está hospedado: com o reranker rodando em CPU, uma pergunta leva cerca de 28 segundos. Os números de qualidade estão abaixo, incluindo os ruins.
+**Situação:** funciona de ponta a ponta na minha máquina (banco, API e front). Decidi não hospedar por enquanto: com o reranker rodando em CPU, uma pergunta leva cerca de 28 segundos, e o reranker hospedado ainda não foi medido. A alternativa é o vídeo de demonstração e as instruções para rodar localmente. Os números de qualidade estão abaixo, incluindo os ruins.
 
 ## Resumo
 
@@ -29,6 +29,19 @@ pergunta + instituição
   -> validação: citação inexistente ou ausente derruba a resposta
   -> resposta + fontes com o texto do artigo e o link do PDF
 ```
+
+## Interface
+
+Front em React (Vite), sem biblioteca de componentes.
+
+- Tela inicial com sugestões de pergunta e escolha entre UFU e UNIUBE. Enter envia e Shift+Enter quebra linha.
+- As marcas `[n]` na resposta são clicáveis e abrem o texto do artigo citado, com o link do PDF.
+- Quando o sistema recusa, a tela mostra o estado "não encontrei" e nenhuma fonte.
+- Cada resposta mostra, de forma discreta, o tempo de busca e geração e os tokens, e tem um link para reportar problema, que abre uma issue pública do GitHub já preenchida (só é enviada se você criar a issue).
+- Um robô acompanha a conversa e muda de pose conforme o estado: acenando, ouvindo enquanto você digita, pensando, apontando para as fontes, recusando e erro. Os olhos seguem o mouse, e as animações são desligadas para quem pede movimento reduzido no sistema.
+- O robô é um desenho original em SVG feito em código, criado com ajuda do Claude. Não usa nenhum personagem de terceiros.
+
+![Tela inicial](docs/tela-inicial.png)
 
 Pontos que valem explicar:
 
@@ -118,11 +131,11 @@ A pergunta "qual o CRA mínimo para pedir exame de suficiência?" era recusada, 
 - **Avaliação pequena:** 32 perguntas no DEV e 30 no TESTE. O TESTE foi usado quatro vezes.
 - **Corpus incompleto:** 10 de 23 fontes ainda sem trechos.
 - **Limites da API em memória:** o limite por IP e o teto diário de tokens somem quando o processo reinicia e não valem com mais de um worker.
-- **Privacidade:** a pergunta vai para a API do Gemini e, se o reranker hospedado estiver ligado, também para a Novita. No plano gratuito do Gemini o Google pode usar o conteúdo para melhorar produtos. Não escreva dados pessoais.
+- **Privacidade:** a pergunta vai para a API do Gemini e, se o reranker hospedado estiver ligado, também para a Novita. No plano gratuito do Gemini o Google pode usar o conteúdo para melhorar produtos. O link "Reportar problema" abre uma issue pública com a pergunta já preenchida; ela só é publicada se a pessoa criar a issue. Não escreva dados pessoais.
 
 ## Como foi feito
 
-Escrevi os testes antes do código e a implementação foi feita por um agente de código (Antigravity). Nada entrava sem `pytest` e `ruff` rodando na minha máquina, e o resumo do agente nunca valia como prova. Os testes e várias decisões foram feitos com ajuda do Claude, em um ambiente separado com uma implementação de referência descartável: cada suíte só era entregue depois de ser testada com mutações (alterar o código de propósito e conferir que algum teste falha). Mais de 500 testes de backend (`pytest`, 80 deles precisam do banco) e 32 de front (`vitest`).
+Escrevi os testes antes do código e a implementação foi feita por um agente de código (Antigravity). Nada entrava sem `pytest` e `ruff` rodando na minha máquina, e o resumo do agente nunca valia como prova. Os testes e várias decisões foram feitos com ajuda do Claude, em um ambiente separado com uma implementação de referência descartável: cada suíte só era entregue depois de ser testada com mutações (alterar o código de propósito e conferir que algum teste falha). Mais de 500 testes de backend (`pytest`, 80 deles precisam do banco) e 107 de front (`vitest`).
 
 ## Como rodar
 
@@ -153,6 +166,7 @@ No Windows (PowerShell) troque `export X="..."` por `$env:X = "..."`. Em outro t
 cd web
 npm install
 npm run dev
+Para apontar o front para outra API, copie `web/.env.example` para `web/.env` e ajuste `VITE_API_URL`.
 ```
 
 O front abre em `http://localhost:5173` e usa `VITE_API_URL` (padrão `http://127.0.0.1:8000`).
@@ -205,8 +219,9 @@ SOURCES.md        links e observações de cada documento
 
 ## Próximos passos
 
+- [x] Hospedagem: decidi não hospedar por ora; a demonstração é em vídeo e o projeto roda localmente.
 - [ ] Diagnosticar as seis recusas indevidas do TESTE.
-- [ ] Medir o reranker hospedado e decidir a hospedagem.
+- [ ] Medir o reranker hospedado.
 - [ ] Decidir se o sistema deve avisar que um dispositivo foi revogado ou substituído.
 - [ ] Processar as 10 fontes que faltam (atividades complementares, PPC, OCR do PIAC).
 - [ ] Repetir a avaliação de recuperação com o corpus corrigido.
