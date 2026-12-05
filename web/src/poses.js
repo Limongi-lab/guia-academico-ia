@@ -13,3 +13,11 @@ export function poseDoTurno(turno) {
   if (turno.resultado) return turno.resultado.recusou ? "recusando" : "apontando";
   return "acenando";
 }
+
+export function poseDoCompanheiro(turnos, digitando) {
+  const ultimo = turnos[turnos.length - 1];
+  if (!ultimo) return digitando ? "ouvindo" : "acenando";
+  if (ultimo.carregando) return "pensando";
+  if (digitando) return "ouvindo";
+  return poseDoTurno(ultimo);
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { POSES, ROTULOS_POSE, poseDoTurno } from "../src/poses.js";
+import { POSES, ROTULOS_POSE, poseDoCompanheiro, poseDoTurno } from "../src/poses.js";
 
 const resultado = (recusou) => ({
   resposta: "texto",
@@ -73,5 +73,31 @@ describe("poseDoTurno", () => {
       turno({}),
     ];
     casos.forEach((c) => expect(POSES).toContain(poseDoTurno(c)));
+  });
+});
+
+describe("poseDoCompanheiro", () => {
+  const ok = turno({ resultado: resultado(false) });
+  const recusa = turno({ resultado: resultado(true) });
+  const falha = turno({ erro: "x" });
+  const espera = turno({ carregando: true });
+
+  it.each([
+    [[], false, "acenando"],
+    [[], true, "ouvindo"],
+    [[espera], false, "pensando"],
+    [[espera], true, "pensando"],
+    [[ok], false, "apontando"],
+    [[ok], true, "ouvindo"],
+    [[recusa], false, "recusando"],
+    [[recusa], true, "ouvindo"],
+    [[falha], false, "erro"],
+    [[falha], true, "ouvindo"],
+    [[recusa, ok], false, "apontando"],
+    [[ok, recusa], false, "recusando"],
+    [[ok, espera], true, "pensando"],
+    [[espera, ok], false, "apontando"],
+  ])("turnos %# digitando=%s -> %s", (turnos, digitando, esperado) => {
+    expect(poseDoCompanheiro(turnos, digitando)).toBe(esperado);
   });
 });
