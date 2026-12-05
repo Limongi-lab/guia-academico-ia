@@ -217,15 +217,6 @@ fontes.json       fontes e prioridades
 SOURCES.md        links e observações de cada documento
 ```
 
-## Próximos passos
-
-- [x] Hospedagem: decidi não hospedar por ora; a demonstração é em vídeo e o projeto roda localmente.
-- [ ] Diagnosticar as seis recusas indevidas do TESTE.
-- [ ] Medir o reranker hospedado.
-- [ ] Decidir se o sistema deve avisar que um dispositivo foi revogado ou substituído.
-- [ ] Processar as 10 fontes que faltam (atividades complementares, PPC, OCR do PIAC).
-- [ ] Repetir a avaliação de recuperação com o corpus corrigido.
-
 ## Licença
 
 MIT
