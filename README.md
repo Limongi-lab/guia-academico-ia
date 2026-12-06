@@ -166,9 +166,8 @@ No Windows (PowerShell) troque `export X="..."` por `$env:X = "..."`. Em outro t
 cd web
 npm install
 npm run dev
-Para apontar o front para outra API, copie `web/.env.example` para `web/.env` e ajuste `VITE_API_URL`.
 ```
-
+Para apontar o front para outra API, copie `web/.env.example` para `web/.env` e ajuste `VITE_API_URL`.
 O front abre em `http://localhost:5173` e usa `VITE_API_URL` (padrão `http://127.0.0.1:8000`).
 
 ### Configuração do servidor
